@@ -148,6 +148,8 @@
         else if(actiontype==2){title='You want to deactive this?'}
         else if(actiontype==3){title='You want to remove this?'}
         else if(actiontype==4){title='You want to emergency this customer?'}
+        else if(actiontype==5){title='You want to block this customer?'}
+        else if(actiontype==6){title='You want to unblock this customer?'}
 
         Swal.fire({
             title: "Are you sure?",

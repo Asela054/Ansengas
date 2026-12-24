@@ -834,6 +834,12 @@ include "include/topnavbar.php";
                         "data": null,
                         "render": function (data, type, full) {
                             var button = '';
+                            if (full['blockstatus'] == 0 && statuscheck == 1) {
+                                button += '<button data-url="process/statuscustomer.php?record=' + full['idtbl_customer'] + '&type=5"  data-actiontype="5" class="btn btn-outline-success btn-sm mr-1 btntableaction"><i class="fas fa-user-slash"></i></button>';
+                            }
+                            else{
+                                button += '<button data-url="process/statuscustomer.php?record=' + full['idtbl_customer'] + '&type=6"  data-actiontype="6" class="btn btn-outline-danger btn-sm mr-1 btntableaction"><i class="fas fa-user-slash"></i></button>';
+                            }
                             button += '<button class="btn btn-outline-dark btn-sm btnadddiscountvalue mr-1" id="' + full['idtbl_customer'] + '" data-toggle="tooltip" data-placement="bottom" title="Add Salesrep"><i class="fas fa-plus-circle"></i></button>';
 
                             button += '<button class="btn btn-outline-orange btn-sm btnaddsalesrep mr-1" id="' + full['idtbl_customer'] + '" data-toggle="tooltip" data-placement="bottom" title="Add Salesrep"><i class="fas fa-user-plus"></i></button>';

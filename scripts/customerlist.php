@@ -37,6 +37,7 @@ $columns = array(
 	array( 'db' => '`u`.`phone`', 'dt' => 'phone', 'field' => 'phone' ),
 	array( 'db' => '`u`.`status`',   'dt' => 'status', 'field' => 'status' ),
 	array( 'db' => '`u`.`type`',   'dt' => 'type', 'field' => 'type' ),
+	array( 'db' => '`u`.`blockstatus`',   'dt' => 'blockstatus', 'field' => 'blockstatus' ),
 	array( 'db' => '`ud`.`area`',   'dt' => 'area', 'field' => 'area' )
 );
 
