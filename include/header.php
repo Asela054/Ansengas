@@ -112,6 +112,39 @@ if(isset($_GET['action'])){
 
         $actionJSON=json_encode($actionObj);
     }
+    else if($_GET['action']==8){
+        $actionObj=new stdClass();
+        $actionObj->icon='fas fa-check-circle';
+        $actionObj->title='';
+        $actionObj->message='Order Completed';
+        $actionObj->url='';
+        $actionObj->target='_blank';
+        $actionObj->type='pink';
+
+        $actionJSON=json_encode($actionObj);
+    }
+    else if($_GET['action']==9){
+        $actionObj=new stdClass();
+        $actionObj->icon='fas fa-times-circle';
+        $actionObj->title='';
+        $actionObj->message='Customer Block Successfully';
+        $actionObj->url='';
+        $actionObj->target='_blank';
+        $actionObj->type='success';
+
+        $actionJSON=json_encode($actionObj);
+    }
+    else if($_GET['action']==10){
+        $actionObj=new stdClass();
+        $actionObj->icon='fas fa-times-circle';
+        $actionObj->title='';
+        $actionObj->message='Customer Unblock Successfully';
+        $actionObj->url='';
+        $actionObj->target='_blank';
+        $actionObj->type='success';
+
+        $actionJSON=json_encode($actionObj);
+    }
 }
 
 function menucheck($arraymenu, $menuID){

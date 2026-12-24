@@ -135,8 +135,7 @@ include "include/topnavbar.php";
                                 </div> 
                                 <div class="col">
                                     <label class="small font-weight-bold text-dark">Officer*</label>
-                                    <select name="officername" id="officername" class="form-control form-control-sm"
-                                        required>
+                                    <select name="officername" id="officername" class="form-control form-control-sm" required>
                                         <option value="">Select</option>
                                         <?php if($resultofficerlist->num_rows > 0) {while ($rowofficerlist = $resultofficerlist-> fetch_assoc()) { ?>
                                         <option value="<?php echo $rowofficerlist['idtbl_employee'] ?>">
